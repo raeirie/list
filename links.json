@@ -17,6 +17,13 @@
       "kind": "link",
       "target": "https://vibe.jauhari.web.id/",
       "note": "33 curated resources for vibe coding — components, motion, design references; tag filters and sorting."
+    },
+    {
+      "title": "Jellykit — free online tools",
+      "slug": "jellykit",
+      "kind": "link",
+      "target": "https://jellykit.site/",
+      "note": "Free tools for images, PDFs, data, code and text, all processed in your browser — no sign-up, no upload."
     }
   ]
 }
